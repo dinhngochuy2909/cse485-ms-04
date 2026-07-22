@@ -1,3 +1,4 @@
+
 # MiniShop — Phiếu 04: PDO CRUD bảng `categories`
 
 ## 1. Thông tin kết nối
@@ -46,3 +47,5 @@ minishop-04/
 - Mọi câu SQL có dữ liệu động đều dùng `prepare()` + `execute()` (placeholder `?`), không nối chuỗi trực tiếp — chống SQL Injection.
 - Trùng tên danh mục (`UNIQUE` trên cột `name`) được bắt bằng `try/catch PDOException`, mã lỗi `23000`, hiển thị thông báo thân thiện thay vì trang trắng.
 - Xóa dùng **POST + confirm JS**, sau khi xóa redirect về `list.php` (mẫu PRG — Post/Redirect/Get) để tránh xóa lặp khi F5.
+=======
+# cse485-ms-04
